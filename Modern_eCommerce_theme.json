@@ -1,0 +1,28 @@
+{
+  "name": "Modern eCommerce Analytics",
+  "dataColors": ["#3B82F6", "#F97316", "#8B5CF6", "#14B8A6", "#2563EB", "#0D9488", "#10B981", "#EF4444", "#F59E0B", "#64748B"],
+  "background": "#FFFFFF",
+  "foreground": "#1E293B",
+  "tableAccent": "#1E293B",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "color": "#1E293B", "fontSize": 13},
+    "label": {"fontFace": "Segoe UI", "color": "#334155", "fontSize": 10}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#E2E8F0"}}, "radius": 12, "width": 1}],
+        "dropShadow": [{"show": true, "color": {"solid": {"color": "#64748B"}}, "position": "Outer", "preset": "Custom", "shadowSpread": 0, "shadowBlur": 12, "angle": 90, "shadowDistance": 4, "transparency": 80}],
+        "title": [{"fontColor": {"solid": {"color": "#1E293B"}}, "bold": true}],
+        "padding": [{"top": 10, "bottom": 10, "left": 12, "right": 12}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F0F4F8"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#F0F4F8"}}, "transparency": 0}]
+      }
+    }
+  }
+}

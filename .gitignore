@@ -1,0 +1,30 @@
+# Python / tooling
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+*.pyc
+
+# Power BI local cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Raw Kaggle data and large derived files (regenerate with the scripts)
+2019-Nov.csv
+2019-Nov_sample_500k_by_user.csv
+powerbi_data/Fact_Events.csv
+
+# Backups, duplicates and archives
+*_backup_*.xlsx
+*.zip
+*.rar
+Bao_Cao_Funnel_RFM.xlsx
+Bao_Cao_eCommerce.pbix
+Bao_Cao_eCommerce_latest.pbix
+PhanDucThe/
+
+# Working files not part of the portfolio
+*.docx
+phan2_ai/cell_tam_dan_vao_colab.py
+phan2_ai/*.html
+~$*
